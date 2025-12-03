@@ -1,0 +1,45 @@
+.articles {
+  display: flex;
+  gap: 20px;
+  max-width: 1000px;
+  margin: auto;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+}
+
+/* Sidebar article list */
+.articles ul {
+  list-style: none;
+  padding: 0;
+  width: 250px;
+  border-right: 1px solid #ddd;
+}
+
+.articles ul li {
+  margin-bottom: 15px;
+}
+
+.articles ul li a {
+  text-decoration: none;
+  color: #333;
+  display: block;
+  padding: 10px;
+  border-radius: 8px;
+  transition: background 0.2s, transform 0.2s;
+}
+
+.articles ul li a:hover {
+  background-color: #f0f0f0;
+  transform: translateX(5px);
+}
+
+.articles ul li h3 {
+  margin: 0;
+  font-size: 1.1rem;
+}
+
+/* Outlet content area */
+.articles > .outlet {
+  flex: 1;
+  padding: 0 20px;
+}

@@ -1,0 +1,79 @@
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+  background: #ffffff;
+  border-bottom: 1px solid #eee;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+  position: sticky; /* optional */
+  top: 0; 
+  z-index: 1000;
+  font-family: "Inter", sans-serif;
+}
+
+nav .logo h1 {
+  font-size: 24px;
+  font-weight: 700;
+  color: #333;
+  letter-spacing: -1px;
+}
+
+.center-item ul {
+  display: flex;
+  list-style: none;
+  gap: 25px;
+}
+
+.center-item ul li a {
+  text-decoration: none;
+  color: #555;
+  font-size: 16px;
+  font-weight: 500;
+  padding-bottom: 4px;
+  transition: 0.3s ease;
+}
+
+/* Active link */
+.center-item ul li a.active {
+  color: #000;
+  border-bottom: 2px solid #000;
+}
+
+/* Hover effect */
+.center-item ul li a:hover {
+  color: #000;
+}
+
+/* Login button */
+.login-btn {
+  padding: 8px 18px;
+  border-radius: 8px;
+  background: #000;
+  border: none;
+  transition: 0.3s ease;
+  color: #fff;
+}
+
+.login-btn:hover {
+  background: #333;
+}
+
+/* Mobile responsive */
+@media (max-width: 768px) {
+  nav {
+    flex-direction: column;
+    gap: 15px;
+    padding: 15px 20px;
+  }
+
+  .center-item ul {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .login-btn {
+    width: 100%;
+    text-align: center;
+  }
+}

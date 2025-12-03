@@ -1,0 +1,57 @@
+.article-comment {
+  max-width: 700px;
+  margin: 30px auto;
+  padding: 25px;
+  font-family: "Inter", Arial, sans-serif;
+  background: #ffffff;
+  border-radius: 14px;
+  box-shadow: 0 4px 18px rgba(0, 0, 0, 0.06);
+  border: 1px solid #f0f0f0;
+}
+
+.article-comment h2 {
+  margin: 0 0 25px;
+  color: #222;
+  font-size: 24px;
+  font-weight: 600;
+  border-left: 4px solid #0073e6;
+  padding-left: 12px;
+}
+
+.article-comment ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.article-comment ul li {
+  background: #fafafa;
+  margin-bottom: 15px;
+  padding: 15px 18px;
+  border-radius: 10px;
+  border: 1px solid #eee;
+  transition: transform 0.15s ease, background 0.15s ease;
+  font-size: 16px;
+  color: #333;
+}
+
+.article-comment ul li:hover {
+  transform: translateY(-3px);
+  background: #f0f7ff;
+  border-color: #d6e8ff;
+}
+
+.article-comment a {
+  display: inline-block;
+  margin-top: 20px;
+  color: #0073e6;
+  font-size: 16px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: 0.2s ease;
+}
+
+.article-comment a:hover {
+  color: #005bb5;
+  text-decoration: underline;
+}

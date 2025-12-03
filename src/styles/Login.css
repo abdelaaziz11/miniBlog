@@ -1,0 +1,56 @@
+.connexion {
+  max-width: 400px;
+  margin: 50px auto;
+  padding: 25px 20px;
+  font-family: Arial, sans-serif;
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+  text-align: center;
+}
+
+.connexion h2 {
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.connexion p {
+  margin-bottom: 15px;
+  color: #555;
+  font-size: 0.95rem;
+}
+
+.onlogin-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.onlogin-form input[type="email"] {
+  padding: 10px;
+  font-size: 1rem;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+.onlogin-form input[type="email"]:focus {
+  border-color: #0073e6;
+}
+
+.seconnecte-btn {
+  padding: 10px 20px;
+  font-size: 1rem;
+  background-color: #0073e6;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.2s, transform 0.2s;
+}
+
+.seconnecte-btn:hover {
+  background-color: #005bb5;
+  transform: translateY(-2px);
+}
